@@ -1,0 +1,20 @@
+{
+  "name": "sheeja-fine-jewellery",
+  "version": "1.0.0",
+  "description": "Sheeja Fine Jewellery — Gold, Silver & Platinum Store (Haute Joaillerie)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": [
+    "jewellery",
+    "gold",
+    "silver",
+    "platinum",
+    "luxury",
+    "haute-joaillerie",
+    "sheeja"
+  ],
+  "author": "Sheeja Haute Joaillerie",
+  "license": "MIT"
+}
